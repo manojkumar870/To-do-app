@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.task-input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.task-input-section input{
+    flex:1;
+    padding:12px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.task-input-section button{
+    padding:12px 20px;
+    border:none;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.task-input-section button:hover{
+    background:#0056b3;
+}
+
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filter-btn{
+    padding:10px 15px;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    background:#ddd;
+}
+
+.filter-btn.active{
+    background:#007bff;
+    color:white;
+}
+
+.stats{
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fafafa;
+    margin-bottom:12px;
+    padding:15px;
+    border-radius:10px;
+    border-left:5px solid #007bff;
+}
+
+.task-item.completed{
+    opacity:0.7;
+}
+
+.task-item.completed .task-text{
+    text-decoration:line-through;
+}
+
+.task-info{
+    display:flex;
+    flex-direction:column;
+}
+
+.task-date{
+    font-size:12px;
+    color:gray;
+}
+
+.actions{
+    display:flex;
+    gap:8px;
+}
+
+.actions button{
+    padding:8px 12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    color:white;
+}
+
+.complete-btn{
+    background:green;
+}
+
+.edit-btn{
+    background:orange;
+}
+
+.delete-btn{
+    background:red;
+}
+
+#emptyState{
+    text-align:center;
+    color:gray;
+    padding:20px;
+    display:none;
+}
+
+@media(max-width:768px){
+
+    .task-input-section{
+        flex-direction:column;
+    }
+
+    .filters{
+        flex-wrap:wrap;
+    }
+
+    .task-item{
+        flex-direction:column;
+        gap:15px;
+        align-items:flex-start;
+    }
+
+}
